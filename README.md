@@ -122,3 +122,4 @@ Solutions to all **150 C programming problems** from the [100 Days of Code (Basi
 | Day 60 | 2026-10-15 | Q110: Write a program to take an integer array arr and an integer k as inputs… | Logic Enhancers | [`Day60/q110.c`](Day60/q110.c) |
 | Day 61 | 2026-10-16 | Q111: Write a program to take an integer array arr and an integer k as inputs… | Logic Enhancers | [`Day61/q111.c`](Day61/q111.c) |
 | Day 62 | 2026-10-17 | Q112: Write a program to take an integer array arr as input. The task is to f… | Logic Enhancers | [`Day62/q112.c`](Day62/q112.c) |
+| Day 63 | 2026-10-18 | Q113: Write a program to take an integer array arr and an integer k as inputs… | Logic Enhancers | [`Day63/q113.c`](Day63/q113.c) |
